@@ -1,0 +1,6 @@
+*.ico
+dist
+build
+*.wav
+*.spec
+ttsgemini.py
